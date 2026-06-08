@@ -1,0 +1,57 @@
+name: denium
+description: "Denimfy - 3D Pantolon Tasarım ve E-Ticaret Uygulaması"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 3D Model Görüntüleyici (GLB)
+  model_viewer_plus: ^1.7.0
+
+  # Renk Seçici (Atölye fırçası)
+  flutter_colorpicker: ^1.1.0
+
+  # Fotoğraf seçici
+  image_picker: ^1.0.7
+
+  # İkonlar
+  font_awesome_flutter: ^11.0.0
+
+  # SVG desteği
+  flutter_svg: ^2.2.4
+
+  cupertino_icons: ^1.0.8
+
+  # ❌ firebase_core    → KALDIRILDI
+  # ❌ firebase_auth    → KALDIRILDI
+  # ❌ google_sign_in   → KALDIRILDI
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/models/
+    - assets/models/pantolon_model.glb
+    - assets/models/kahverengikargo.glb
+    - assets/images/google.png
+    - assets/images/beyazkazak.jpg
+    - assets/images/beyazsweatshirt.jpg
+    - assets/images/beyaztisort.jpg
+    - assets/images/lacivertkazak.jpg
+    - assets/images/lacivertsweatshirt.jpg
+    - assets/images/laciverttisort.jpg
+    - assets/images/siyahkazak.jpg
+    - assets/images/siyahsweatshirt.jpg
+    - assets/images/siyahtisort.jpg
